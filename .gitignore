@@ -1,0 +1,31 @@
+# Local parameter files — real values never get committed
+infra/parameters.local.json
+*.local.json
+*.tfvars
+*.tfvars.json
+
+# Secrets and keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.cer
+id_rsa*
+id_ed25519*
+*.pub
+
+# Azure CLI / local state
+.azure/
+*.azureproj
+
+# Compiled ARM templates (build artifacts; Bicep is the source)
+infra/*.json
+!infra/parameters.example.json
+*.arm.json
+
+# OS / editor noise
+.DS_Store
+.vscode/
+.idea/
